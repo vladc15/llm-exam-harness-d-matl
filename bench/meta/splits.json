@@ -1,0 +1,6 @@
+{
+ "_note": "search: the proposer sees scores and traces. test: run once, for the final candidates only; never read while searching.",
+ "search": [["Mechanik", "Mechanik_FS2022_EN"], ["Thermal and Transport Properties", "TTP_2023FS"]],
+ "test": [["Mechanik", "Mechanik_HS2022"], ["Thermal and Transport Properties", "TTP_2022HS"],
+          ["Physik I", "Physik_I_2021HS"], ["Chemie II", "Chemie_II_2023_FS_nosol"]]
+}

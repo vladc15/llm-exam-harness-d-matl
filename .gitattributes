@@ -1,0 +1,2 @@
+# shell scripts run in WSL bash, which fails on CRLF line endings (core.autocrlf would add them on checkout)
+*.sh text eol=lf

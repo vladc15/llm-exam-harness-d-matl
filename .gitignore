@@ -1,0 +1,34 @@
+.history
+data/*
+# bench
+bench/.env
+bench/.env.*
+bench/results/*
+# slide figures (aggregate scores only, no exam content; made by bench/make_figures.py) are committed
+!bench/results/figures/
+bench/workspaces/
+bench/__pycache__/
+__pycache__/
+bench/items/
+bench/reference/
+bench/fixes/
+# transcriptions of student course material (bench/transcribe_materials.py): as private as the PDFs in data/
+bench/materials/
+.venv-linux/
+bench/materials_index/
+# Synthetic answer keys (Claude-drafted), their LLM cross-check keys and question indexes (extension exams): local only,
+# they contain exam text (the repo will become public).
+bench/reference_llm/**/*__synthetic.json
+bench/reference_llm/**/*__qwen35.json
+bench/reference_llm/**/_cache_*__qwen35/
+bench/reference_llm/**/_cache_*__kimi/
+bench/reference_llm/**/_cache_*__qwen38idx/
+report/
+# never publish
+bench/reference_llm/
+command_line_scoring/workspaces/
+command_line_scoring/demo_workspace*/
+.env
+.env.*
+*.zip
+__pycache__/
